@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@iarna/toml": "^2.2.5",
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "optionalDependencies": {
     "@opencode-ai/sdk": "1.18.30"
